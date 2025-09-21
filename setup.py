@@ -1,0 +1,35 @@
+from setuptools import setup, find_namespace_packages
+
+setup(
+    name="drone_threat_assessment",
+    version="1.0.0",
+    author="Beko Project Team",
+    author_email="your.email@example.com",
+    description="A library for real-time drone threat assessment and behavior analysis",
+    long_description=open("README.md", encoding="utf-8").read(),
+    long_description_content_type="text/markdown",
+    url="https://github.com/yourusername/drone_threat_assessment",
+    package_dir={"": "src"},
+    packages=find_namespace_packages(where="src"),
+    classifiers=[
+        "Development Status :: 4 - Beta",
+        "Intended Audience :: Science/Research",
+        "Operating System :: OS Independent",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.8",
+        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Topic :: Scientific/Engineering :: Artificial Intelligence",
+        "Topic :: Security",
+    ],
+    python_requires=">=3.8",
+    install_requires=[
+        "numpy>=1.21.0",
+        "tensorflow>=2.9.0",
+        "scikit-learn>=1.0.0",
+        "scipy>=1.7.0",
+        "matplotlib>=3.4.0",
+    ],
+    include_package_data=True,
+    package_data={"": ["*.txt", "*.md"]},
+)

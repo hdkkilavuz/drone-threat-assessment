@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drone_threat_assessment"
+version = "1.0.0"
+description = "A library for real-time drone threat assessment and behavior analysis"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Beko Project Team", email = "your.email@example.com"}
+]
+dependencies = [
+    "numpy>=1.21.0",
+    "tensorflow>=2.9.0",
+    "scikit-learn>=1.0.0",
+    "scipy>=1.7.0",
+    "matplotlib>=3.4.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["drone_threat_assessment"]
+
+[project.urls]
+"Homepage" = "https://github.com/yourusername/drone-threat-assessment"
+"Bug Tracker" = "https://github.com/yourusername/drone-threat-assessment/issues"
+
+[tool.setuptools_scm]
+write_to = "src/_version.py"
+
+[tool.black]
+line-length = 88
+target-version = ['py38']
+include = '\.pyi?$'
+
+[tool.isort]
+profile = "black"
+multi_line_output = 3
