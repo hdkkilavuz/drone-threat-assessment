@@ -116,13 +116,13 @@ A comprehensive library for real-time drone threat assessment and behavior analy
 ### Install from GitHub
 
 ```bash
-pip install git+https://github.com/yourusername/drone-threat-assessment.git
+pip install git+https://github.com/hdkkilavuz/drone-threat-assessment.git
 ```
 
 Or clone and install in development mode:
 
 ```bash
-git clone https://github.com/yourusername/drone-threat-assessment
+git clone https://github.com/hdkkilavuz/drone-threat-assessment
 cd drone-threat-assessment
 pip install -e .
 ```
